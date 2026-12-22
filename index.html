@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>A spasso per la Scozia — Guida & Itinerari</title>
+  <link rel="icon" type="image/jpeg" href="logo.jpeg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-512.png">
+  <meta name="apple-mobile-web-app-title" content="A spasso Scozia">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand-wrap">
+      <img src="logo.jpeg" alt="A spasso per la Scozia" class="brand-logo">
+      <div>
+        <div class="brand-title">A spasso per la Scozia 🏴󠁧󠁢󠁳󠁣󠁴󠁿</div>
+        <div class="brand-sub">Guide, Itinerari & Consigli</div>
+      </div>
+    </div>
+    <button id="btn-lang" class="lang-btn" onclick="toggleLang()">🇮🇹 IT / 🇬🇧 EN</button>
+  </header>
+
+  <main id="app-content" class="app-main"></main>
+
+  <nav class="bottom-nav">
+    <button class="nav-item active" data-tab="checklist" onclick="switchTab('checklist')"><span class="nav-ico">🧳</span><span id="nav-lbl-checklist" class="nav-txt">Valigia</span></button>
+    <button class="nav-item" data-tab="itinerary" onclick="switchTab('itinerary')"><span class="nav-ico">🗺️</span><span id="nav-lbl-itinerary" class="nav-txt">Itinerario</span></button>
+    <button class="nav-item" data-tab="docs" onclick="switchTab('docs')"><span class="nav-ico">🛂</span><span id="nav-lbl-docs" class="nav-txt">ETA/Soldi</span></button>
+    <button class="nav-item" data-tab="transport" onclick="switchTab('transport')"><span class="nav-ico">🚗</span><span id="nav-lbl-transport" class="nav-txt">Muoversi</span></button>
+    <button class="nav-item" data-tab="attractions" onclick="switchTab('attractions')"><span class="nav-ico">🏰</span><span id="nav-lbl-attractions" class="nav-txt">Attrazioni</span></button>
+    <button class="nav-item" data-tab="tips" onclick="switchTab('tips')"><span class="nav-ico">📚</span><span id="nav-lbl-tips" class="nav-txt">Libri/Tips</span></button>
+    <button class="nav-item" data-tab="places" onclick="switchTab('places')"><span class="nav-ico">🆘</span><span id="nav-lbl-places" class="nav-txt">SOS/Info</span></button>
+  </nav>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");</script>
+</body>
+</html>
